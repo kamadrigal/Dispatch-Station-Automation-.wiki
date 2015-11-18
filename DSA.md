@@ -115,3 +115,11 @@ for (int i=0; i < drarray.Length; i++)
 <dd>Mediante este experimento nos dimos cuenta que el rendimiento es mucho mejor que el uso de listas, ya que proporciona, más rapidez a la hora de generar resultados y es más fácil manipular la información por las funciones proporcionadas por C#.
 </dd>
 ## Bibliografía 
+<dd>Microsoft (s. f.). DataTable (Clase) Recuperado de https://msdn.microsoft.com/es-es/library/system.data.datatable(v=vs.110).aspx
+
+Pérez, B. (2015). Tupera (Versión Alnitak) [Software]. San José, Costa Rica.
+
+Stack Exchanged (s. f.). How to create a DataTable in C# and how to add rows? Recuperado de http://stackoverflow.com/questions/1042618/how-to-create-a-datatable-in-c-sharp-and-how-to-add-rows
+
+Stack Overflow (s. f.). Importing Excel into a DataTable Quickly Recuperado de http://stackoverflow.com/questions/17577184/importing-excel-into-a-datatable-quickly
+</dd>
