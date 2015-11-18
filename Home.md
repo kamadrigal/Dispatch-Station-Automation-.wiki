@@ -43,7 +43,7 @@ class Program
     }
 }
 ```
-<dd>Primeramente, se define cual será la estructura de la tabla, para poder instanciarla (Figura 1), es importante agregar una variable contador para agregar un ‘ID’ por cada fila, y la búsqueda sea más fácil (Figura 2). Luego, se define el algoritmo para poder procesar dicha información de la mejor manera, en el cual consiste en pasar una tabla de Excel a datatable, pero antes debe ser filtrada, usando la distintas funcionalidades que proporciona la estructura datatable en C# (Figura 3). Una vez procesada la información se generara la tabla esperada.
+<dd>Primeramente, se define cual será la estructura de la tabla, para poder instanciarla como se observa en el codigo anterior, es importante agregar una variable contador para agregar un ‘ID’ por cada fila, y la búsqueda sea más fácil. Luego, se define el algoritmo para poder procesar dicha información de la mejor manera, en el cual consiste en pasar una tabla de Excel a datatable, pero antes debe ser filtrada, usando la distintas funcionalidades que proporciona la estructura datatable en C#, como se observa en el siguiente codigo. Una vez procesada la información se generara la tabla esperada.
 </dd>
 ```javascript
 protected void addRow_Click(object sender, EventArgs e)
